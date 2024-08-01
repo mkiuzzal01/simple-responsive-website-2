@@ -17,3 +17,15 @@
     color: white;
     border-radius:41px;
 }
+/* Header style */
+header {
+ max-width:1480px;
+  margin: 0 auto;
+}
+/* this is nav related style here */
+nav {
+  padding-top: 85px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
