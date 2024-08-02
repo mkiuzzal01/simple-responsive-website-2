@@ -29,3 +29,20 @@ nav {
   justify-content: space-between;
   align-items: center;
 }
+.nav-title {
+  color: #3a3a3a;
+  font-size:1.25rem;
+  font-weight: 700;
+}
+.Nav-link > ul {
+  display: flex;
+}
+.Nav-link li {
+  list-style: none;
+  margin-left: 20px;
+}
+.Nav-link li a {
+  color: #3a3a3a;
+  font-size:1rem;
+  font-weight: 600;
+}
