@@ -56,3 +56,13 @@ nav {
 .banner-content {
   /* padding-right: 130px; */
 }
+.banner-title {
+  color: #3a3a3a;
+  font-size:3.25rem;
+  font-weight: 700;
+}
+.banner-description {
+  color: #3a3a3a;
+  font-size:1rem;
+  font-weight: 600;
+}
