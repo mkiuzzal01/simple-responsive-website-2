@@ -73,3 +73,12 @@ nav {
 .banner-img {
   width:100%;
 }
+/* Media Screen control */
+/* Mobile Device */
+@media screen and (max-width:576px) {
+    nav,
+    .banner{
+        flex-direction: column;
+    }
+
+}
