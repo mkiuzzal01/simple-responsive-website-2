@@ -80,5 +80,8 @@ nav {
     .banner{
         flex-direction: column;
     }
-
+    .banner-content{
+        text-align: center;
+    }
 }
+
