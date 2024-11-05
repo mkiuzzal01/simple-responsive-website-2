@@ -85,3 +85,10 @@ nav {
     }
 }
 
+/* Medium Device */
+@media screen and (min-width:576px)  and (Max-width:980px){
+    nav,
+    .banner{
+        flex-direction: column;
+    }
+}
