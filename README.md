@@ -10,3 +10,6 @@ A responsive landing page header and hero showcase for creator and photography g
 
 ## Media Assets (`images/`)
 Includes hero artwork (`main-camera.png`, `Circle design.svg`) and creator gear assets (`camera.png`, `action.png`, `drone.png`, `tripod.png`, `mic.png`, `airpod.png`, `lights.png`, `single-light.png`, `setup.png`, `gear.png`).
+
+## Run Locally
+Open `index.html` directly in any modern browser.
